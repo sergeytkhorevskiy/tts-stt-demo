@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "text": "Hello, this is a test of the text-to-speech system.",
+    "language": "en"
+  },
+  {
+    "id": 2,
+    "text": "Artificial intelligence can generate realistic voices.",
+    "language": "en"
+  },
+  {
+    "id": 3,
+    "text": "Bonjour, ceci est un test du système de synthèse vocale.",
+    "language": "fr-fr"
+  },
+  {
+    "id": 4,
+    "text": "Olá, este é um teste do sistema de síntese de voz.",
+    "language": "pt-br"
+  },
+  {
+    "id": 5,
+    "text": "Welcome to the world of speech synthesis technology.",
+    "language": "en"
+  },
+  {
+    "id": 6,
+    "text": "L'intelligence artificielle peut générer des voix réalistes.",
+    "language": "fr-fr"
+  },
+  {
+    "id": 7,
+    "text": "A inteligência artificial pode gerar vozes realistas.",
+    "language": "pt-br"
+  },
+  {
+    "id": 8,
+    "text": "Machine learning models can create natural sounding speech.",
+    "language": "en"
+  }
+]
